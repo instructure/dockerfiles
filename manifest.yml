@@ -226,6 +226,11 @@ node-oreo:
       base_image: core:noble
       multiarch: true
       cache_bust: '2026-10-22'
+    '26': # Supported until 04/30/2029
+      node_version: '26'
+      base_distro: noble
+      base_image: core:noble
+      multiarch: true
 
 node-passenger:
   versions:

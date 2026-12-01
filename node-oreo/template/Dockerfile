@@ -16,6 +16,9 @@ RUN mkdir -p /etc/apt/keyrings && \
   apt-get install -y --no-install-recommends nodejs jq moreutils && \
   apt-get clean && \
   rm -rf /var/lib/apt/lists/* /tmp/* /var/tmp/* && \
+<% if node_version.to_i >= 25 -%>
+  npm install -g corepack && \
+<% end -%>
   corepack enable && \
   corepack prepare pnpm@8.15.0 --activate
 
