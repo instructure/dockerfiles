@@ -195,6 +195,12 @@ node:
       base_image: core:jammy
       multiarch: true
       cache_bust: '2026-10-22'
+    '26': # Supported until 04/30/2029
+      node_version: '26'
+      npm_version: '11.20.0'
+      base_distro: jammy
+      base_image: core:jammy
+      multiarch: true
 
 node-oreo:
   defaults:
