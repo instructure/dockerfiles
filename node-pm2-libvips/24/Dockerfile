@@ -48,9 +48,9 @@ RUN \
 # Build libvips
 WORKDIR /tmp
 RUN \
-  curl -L -O https://github.com/libvips/libvips/releases/download/v8.18.7/vips-8.18.7.tar.xz && \
-  tar vxJf vips-8.18.7.tar.xz && \
-  cd vips-8.18.7 && \
+  curl -L -O https://github.com/libvips/libvips/releases/download/v8.18.8/vips-8.18.8.tar.xz && \
+  tar vxJf vips-8.18.8.tar.xz && \
+  cd vips-8.18.8 && \
   meson setup build --libdir=lib --buildtype=release --reconfigure -Dheif=enabled -Dheif-module=enabled && \
   cd build && \
   meson compile && \
