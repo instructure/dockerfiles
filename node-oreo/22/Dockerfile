@@ -8,7 +8,7 @@ LABEL maintainer="Instructure"
 
 USER root
 
-ENV CACHE_BUST 2026-10-22
+ENV CACHE_BUST 2026-12-14
 
 # Install Node.js from NodeSource, jq, and enable corepack for pnpm
 RUN mkdir -p /etc/apt/keyrings && \

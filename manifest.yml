@@ -187,20 +187,21 @@ node:
       base_distro: jammy
       base_image: core:jammy
       multiarch: true
-      cache_bust: '2026-10-22'
+      cache_bust: '2026-12-14'
     '24': # Supported until 04/30/2028
       node_version: '24'
       npm_version: '11.11.0'
       base_distro: jammy
       base_image: core:jammy
       multiarch: true
-      cache_bust: '2026-10-22'
+      cache_bust: '2026-12-14'
     '26': # Supported until 04/30/2029
       node_version: '26'
       npm_version: '11.20.0'
       base_distro: jammy
       base_image: core:jammy
       multiarch: true
+      cache_bust: '2026-12-14'
 
 node-oreo:
   defaults:
@@ -219,18 +220,19 @@ node-oreo:
       base_distro: noble
       base_image: core:noble
       multiarch: true
-      cache_bust: '2026-10-22'
+      cache_bust: '2026-12-14'
     '24': # Supported until 04/30/2028
       node_version: '24'
       base_distro: noble
       base_image: core:noble
       multiarch: true
-      cache_bust: '2026-10-22'
+      cache_bust: '2026-12-14'
     '26': # Supported until 04/30/2029
       node_version: '26'
       base_distro: noble
       base_image: core:noble
       multiarch: true
+      cache_bust: '2026-12-14'
 
 node-passenger:
   versions:

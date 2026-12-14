@@ -8,6 +8,8 @@ LABEL maintainer="Instructure"
 
 USER root
 
+ENV CACHE_BUST 2026-12-14
+
 ENV NODE_VERSION 26
 ENV NPM_VERSION 11.20.0
 
