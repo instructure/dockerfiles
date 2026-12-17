@@ -252,6 +252,10 @@ node-passenger:
       base_distro: jammy
       base_image: node:22
       multiarch: true
+    '24':
+      base_distro: jammy
+      base_image: node:24
+      multiarch: true
 node-passenger-sigsci:
   versions:
     '18':
